@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIVE AND RIDE KIGALI</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="top-buttons">
+        <a href="#" id="favorites-btn"><i class="fa fa-heart"></i>Favorites</a>
+        <a href="#" id="account-btn"><i class="fa fa-user"></i>Accounts</a>
+      </div>
+    </header>
+
+    <main>
+      <h1>LIVE AND RIDE KIGALI</h1>
+      <h2>WELCOME TO KIGALI LIFESTYLE</h2>
+      <p class="explore-text">Explore Houses and Cars on one powerful platform</p>
+      <div class="button-group">
+        <button id="houses" class="orange-btn" onclick="explore('houses')">HOUSES</button>
+        <button id="cars" class="green-btn" onclick="explore('cars')">CARS</button>
+      </div>
+    </main>
+
+    <footer>
+      <p>© LIVE AND RIDE KIGALI</p>
+    </footer>
+  </div>
+
+  <!-- Login / Signup Modal -->
+  <div id="account-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Login / Sign Up</h2>
+      <form>
+        <label>Email</label>
+        <input type="email" placeholder="Enter Email" required>
+        <label>Password</label>
+        <input type="password" placeholder="Enter Password" required>
+        <button type="submit">Login</button>
+        <p style="margin:10px 0;">or sign up with</p>
+        <div class="social-buttons">
+          <button class="google-btn"><i class="fa fa-google"></i> Gmail</button>
+          <button class="facebook-btn"><i class="fa fa-facebook"></i> Facebook</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Favorites Modal -->
+  <div id="favorites-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Your Favorites</h2>
+      <div class="favorite-item">
+        <h3 style="color:orange;">🏠 House in Kacyiru</h3>
+        <p>Modern 3-bedroom house with lake view.</p>
+      </div>
+      <div class="favorite-item">
+        <h3 style="color:green;">🚗 Toyota RAV4</h3>
+        <p>Clean condition, 2018 model.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

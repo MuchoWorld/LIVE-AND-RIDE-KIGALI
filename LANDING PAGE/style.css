@@ -1,0 +1,249 @@
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', serif;
+}
+
+body {
+  background: url('images/page2.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Buttons for Houses and Cars */
+.orange-btn {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  margin: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Times New Roman', serif;
+}
+
+.orange-btn:hover {
+  background-color: #ffb347;
+}
+
+.green-btn {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  margin: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Times New Roman', serif;
+}
+
+.green-btn:hover {
+  background-color: #32cd32;
+}
+
+/* Keep your existing style rules below */
+
+/* ---------- Modals ---------- */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8);
+  font-family: 'Times New Roman', serif;
+}
+
+.modal-content {
+  background-color: #111;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255,255,255,0.2);
+}
+
+.close {
+  color: #ff8c00;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: white;
+}
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-content input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.modal-content button {
+  padding: 10px;
+  background-color: #ff8c00;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background-color: #e07b00;
+}
+
+.favorite-item {
+  background-color: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+/* --- Title adjustments --- */
+h1 {
+  font-size: 52px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  font-family: 'Times New Roman', serif;
+}
+
+h2 {
+  font-size: 24px;
+  color: #ddd;
+  margin-bottom: 25px;
+  font-family: 'Times New Roman', serif;
+}
+
+/* --- Interactive Top Buttons --- */
+header .top-buttons a {
+  font-size: 18px;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Times New Roman', serif;
+}
+
+header .top-buttons a:hover {
+  background-color: rgba(255,255,255,0.1);
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(255,255,255,0.4);
+}
+
+header .top-buttons a i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+header .top-buttons a:hover i {
+  transform: rotate(15deg);
+  color: #ff8c00;
+}
+
+/* --- Centered Top Buttons --- */
+header .top-buttons {
+  display: flex;
+  justify-content: center; /* centers them in the middle */
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+/* --- Interactive Favorites and Accounts --- */
+header .top-buttons a {
+  font-size: 18px;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Times New Roman', serif;
+}
+
+header .top-buttons a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+header .top-buttons a i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+header .top-buttons a:hover i {
+  transform: rotate(15deg);
+  color: #ff8c00;
+}
+
+/* --- Title Adjustments --- */
+h1 {
+  font-size: 58px;
+  font-weight: bold;
+  color: orange; /* main title in orange */
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  font-family: 'Times New Roman', serif;
+}
+
+h2 {
+  font-size: 22px;
+  color: #e0e0e0;
+  margin-bottom: 25px;
+  font-family: 'Times New Roman', serif;
+}
+
+.logo h1:hover {
+  color: #ff6600;
+  text-shadow: 0 0 8px rgba(255, 102, 0, 0.6);
+  transition: all 0.3s ease;
+}
+.orange-button:hover {
+  background-color: #ff6600;
+  color: white;
+}
+h1, h2, h3 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
